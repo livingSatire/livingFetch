@@ -12,7 +12,7 @@ if [[ $1 == "-b" || $1 == "--brief" ||  $2 == "-b" || $2 == "--brief" ]]; then
     brief_mode="true"
 fi
 
-if [ $clear_mode == "true" ]; then
+if [[ $clear_mode == "true" ]]; then
     clear
 
 fi
@@ -27,7 +27,7 @@ echo -e "${BLACK}-------------"
 echo -e "${BLUE}|livingFetch|"
 echo -e "${BLACK}-------------"
 
-if [ $brief_mode == "false" ]; then
+if [[ $brief_mode == "false" ]]; then
     . /etc/os-release
     echo -e "${GREEN}OS: ${RED}$PRETTY_NAME"
     echo -e "${GREEN}kernel: ${RED}$(uname -r)"
